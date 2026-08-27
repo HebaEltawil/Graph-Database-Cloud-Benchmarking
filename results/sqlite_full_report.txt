@@ -1,0 +1,9 @@
+=== SQLITE GRAPH REPORT ===
+Loading Time: 0.32 s
+Rels/Sec: 313543.36
+Point_Lookup: p50=0.03 ms, p95=0.04 ms
+Indexed_Lookup: p50=0.03 ms, p95=0.04 ms
+1_Hop_Traversal: p50=0.08 ms, p95=0.71 ms
+2_Hop_Traversal: p50=0.10 ms, p95=19.72 ms
+3_Hop_Traversal: p50=390.25 ms, p95=4771.56 ms
+Aggregation_Avg: p50=0.04 ms, p95=0.12 ms

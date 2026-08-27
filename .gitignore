@@ -1,0 +1,6 @@
+.env
+venv/
+.venv/
+__pycache__/
+data/kuzu_db/
+data/sqlite_graph.db

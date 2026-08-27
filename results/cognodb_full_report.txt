@@ -1,0 +1,20 @@
+=== COGNODB BENCHMARK REPORT ===
+
+1. DATA LOADING
+   - Wall Time: 20.56 s
+   - Nodes/sec: 127.64
+   - Rels/sec: 4862.64
+
+2. LATENCIES (p50 / p95 ms)
+   - Point_Lookup: p50=133.14 ms, p95=140.95 ms
+   - Indexed_Lookup: p50=131.91 ms, p95=141.98 ms
+   - 1_Hop_Traversal: p50=136.22 ms, p95=146.70 ms
+   - 2_Hop_Traversal: p50=159.69 ms, p95=563.20 ms
+   - 3_Hop_Traversal: p50=138.44 ms, p95=199.31 ms
+   - Aggregation_Avg: p50=132.49 ms, p95=139.21 ms
+
+3. MIXED WORKLOAD CONCURRENCY
+   - Sustained QPS (10 clients): 62.40 QPS
+
+4. FOOTPRINT
+   - Specs: Burstable 0.5 vCPU, 256 MB RAM

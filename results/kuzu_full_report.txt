@@ -1,0 +1,9 @@
+=== KÙZUDB REPORT ===
+Loading Time: 200.06 s
+Rels/Sec: 499.84
+Point_Lookup: p50=0.63 ms, p95=1.10 ms
+Indexed_Lookup: p50=0.48 ms, p95=0.62 ms
+1_Hop_Traversal: p50=1.49 ms, p95=1.78 ms
+2_Hop_Traversal: p50=4.14 ms, p95=5.17 ms
+3_Hop_Traversal: p50=11.13 ms, p95=13.56 ms
+Aggregation_Avg: p50=1.16 ms, p95=1.38 ms

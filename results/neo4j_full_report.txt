@@ -1,0 +1,20 @@
+=== NEO4J AURA BENCHMARK REPORT ===
+
+1. DATA LOADING
+   - Wall Time: 14.25 s
+   - Nodes/sec: 184.25
+   - Rels/sec: 7018.97
+
+2. LATENCIES (p50 / p95 ms)
+   - Point_Lookup: p50=61.15 ms, p95=64.46 ms
+   - Indexed_Lookup: p50=61.85 ms, p95=90.21 ms
+   - 1_Hop_Traversal: p50=64.52 ms, p95=163.12 ms
+   - 2_Hop_Traversal: p50=64.70 ms, p95=87.67 ms
+   - 3_Hop_Traversal: p50=65.09 ms, p95=85.42 ms
+   - Aggregation_Avg: p50=63.97 ms, p95=279.49 ms
+
+3. MIXED WORKLOAD CONCURRENCY
+   - Sustained QPS: 107.78 QPS
+
+4. FOOTPRINT
+   - Specs: Free Tier Tier (Limited vCPU/RAM capped)

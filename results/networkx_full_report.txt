@@ -1,0 +1,9 @@
+=== NETWORKX REPORT ===
+Loading Time: 3.89 s
+Rels/Sec: 25688.06
+Point_Lookup: p50=0.00 ms, p95=0.00 ms
+Indexed_Lookup: p50=0.00 ms, p95=0.00 ms
+1_Hop_Traversal: p50=0.00 ms, p95=0.01 ms
+2_Hop_Traversal: p50=1.65 ms, p95=6.29 ms
+3_Hop_Traversal: p50=2.25 ms, p95=4.96 ms
+Aggregation_Avg: p50=0.02 ms, p95=0.14 ms
